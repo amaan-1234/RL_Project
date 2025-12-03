@@ -1,0 +1,30 @@
+environment:
+  site_limit_kw: 200.0
+  step_min: 15
+  k_slots: 12
+
+reward:
+  lambda_peak: 5.0
+  lambda_deadline: 10.0
+
+training:
+  total_timesteps: 400000
+  learning_rate: 0.0003
+  batch_size: 256
+  checkpoint_freq: 50000
+
+paths:
+  data_dir: data/processed
+  models_dir: models
+  tb_dir: tb
+
+v2g:
+  enabled: false
+  efficiency: 0.90
+  min_soc_buffer: 0.05
+
+stochastic_arrivals:
+  enabled: false
+  rate_smoothing: true
+  min_arrival_rate: 0.1
+
